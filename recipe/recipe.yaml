@@ -1,6 +1,6 @@
 context:
   name: roboplan
-  version: "0.8.0"
+  version: "0.9.0"
   library_prefix: ${{ "Library/" if win else "" }}
 
 recipe:
@@ -9,10 +9,10 @@ recipe:
 
 source:
   url: https://github.com/open-planning/roboplan/archive/refs/tags/${{ version }}.tar.gz
-  sha256: 7e93c18535d88636b9af3d615a3f6af656561d501cd27beb4f76c2177be1d669
+  sha256: 042971cc5a85ec4e4275bc2f7767a6a33393a0a358663e083d82b936a0b69b59
 
 build:
-  number: 3
+  number: 0
 
 # Two runs of upstream's superbuild/ tree feed every output below:
 #   - roboplan-cpp: Python bindings off, split into the libroboplan-* outputs.
